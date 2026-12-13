@@ -1,4 +1,4 @@
-# Progetto Tecnologie Web - Gruppo 2
+# Progetto Tecnologie Web - Officina del vinile
 
 ## Componenti del gruppo
 * **Gianluca Loffrè** - Matricola: `0612710689`
